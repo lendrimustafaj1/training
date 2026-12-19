@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- A 900x600 drawing area with a border -->
+    <canvas id="mycanvas" width="900" height="600" style="border: 1px solid rgb(0, 0, 0);"></canvas>
+
+    <script>
+         // 1. Find the canvas
+        const canvas = document.getElementById("mycanvas");
+    </script>
+</body>
+</html>
+//1.Find the paper.
+const canvas=document.getElementById("mycanvas");
+//2. get the pen
+const ctx=canvas.getContext("2d");
+//3.Pick a color
+ctx.fillStyle="black";
+//4.Draw a rectangle:across,down,wide,tall.
+ctx.fillRect(250,450,450,450);
+ctx.fillStyle="brown";
+ctx.beginPath();
+ctx.moveTo(250,450);
+ctx.lineTo(700,450);
+ctx.lineTo(475,250);
+ctx.fillStyle="red";
+ctx.closePath();
+ctx.fill();
+ctx.fillStyle="blue";
+ctx.fillRect(420,750,90,550);
+
+ctx.fillStyle="yellow";
+ctx.beginPath();
+ctx.arc(840,80,80,8,Math,PI*8);
+ctx.fillStyle="black";
+ctx.fill();
+ctx.font="24px Arial";
+ctx.fillStyle="Navy";
+ctx.fillText("house",400,20,200,200);
+canvas.arc(150,124,124)
+</script>
+</body>house
+</html>
+
